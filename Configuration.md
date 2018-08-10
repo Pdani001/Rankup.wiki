@@ -13,6 +13,7 @@ messages:
     next_rank: '&dNext rank: &f{rank}&r'
   reloaded: Plugin reloaded! # Plugin reloaded text
   rank_changed: '&aYour rank successfully changed to &f{rank}&a!' # "/rankup set" text
+  rank_changed_other: '&c{player}''s &arank successfully changed to &f{rank}&a!' # "/rankup set" text for other players
   rank_not_found: 'This rank doesn''t exist!' # Unknown rank
   getrank:
     same_rank: You already have this rank! # Already owned rank
