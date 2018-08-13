@@ -25,7 +25,7 @@ messages:
 
 ranks: # Rank list
   '1':
-    name: coal # PermissionsEX (or other unknown supported permission plugin) group name (+getrank name)
+    name: coal # Group name in permissions plugin (+getrank name)
     display: '&8Coal' # Displayed name
     priority: 1 # Rank priority (higher=better rank;0=default)
     price: 100 # Price of rank
